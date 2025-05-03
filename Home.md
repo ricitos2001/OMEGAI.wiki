@@ -1,4 +1,4 @@
---(This wikki still's on development and many thinks will be chang in the future)--
+*__(This wikki still's on development and many thinks will be chang in the future)__*
 # Welcome to the OMEGAI 😎💬 wiki!
 This space is here to give you a quick overview, but for more detailed information, we encourage you to check out the full [😎💬 OMEGAI website](https://ricitos2001.github.io/OMEGAI/). There you'll find the complete context behind the project, along with all the details and motivations that went into creating 😎💬 OMEGAI.
 
