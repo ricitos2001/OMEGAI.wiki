@@ -8,3 +8,6 @@ For a thorough look at OMEGAI 😎💬 functions, parameters, and how everything
 If you want to learn how to integrate OMEGAI 😎💬 into your CI/CD pipeline, check out the [Using in a pipeline](https://github.com/ricitos2001/OMEGAI/wiki/Using-in-a-pipeline) page. This guide will walk you through the setup process and provide an example configuration.
 
 ## Devlog
+If you're interested in following the development journey of OMEGAI 😎💬, be sure to check out the [Devlog](https://github.com/ricitos2001/OMEGAI/wiki/Devlog). This page will contain all the entries from the development log, offering insights into the challenges, solutions, and thought processes behind the project.
+
+Thanks for your interest in OMEGAI 😎💬! Feel free to explore, contribute, and use this project to inspire your own creations.
