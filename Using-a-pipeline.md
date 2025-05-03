@@ -1,1 +1,1 @@
- This page specifically demonstrates how to set up OMEGAI 😎💬 such a pipeline using GitHub Actions, the same principles can be applied to other CI/CD tools or workflows.
+This page specifically demonstrates how to set up OMEGAI 😎💬 such a pipeline using GitHub Actions, the same principles can be applied to other CI/CD tools or workflows.
